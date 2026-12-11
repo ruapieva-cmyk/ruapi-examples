@@ -1,0 +1,4 @@
+title: Claude, GPT и DeepSeek по API — примеры подключения
+description: Настройка Claude Code, Codex, Cline и Cherry Studio через OpenAI- и Anthropic-совместимый API. Разбор ошибок 401, 403, 404, 429.
+lang: ru
+theme: jekyll-theme-cayman

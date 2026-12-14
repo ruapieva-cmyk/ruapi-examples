@@ -23,6 +23,14 @@
 | Cline (VS Code) | [tools/cline.md](tools/cline.md) |
 | Cherry Studio | [tools/cherry-studio.md](tools/cherry-studio.md) |
 
+## Разборы
+
+| Тема | Статья |
+|---|---|
+| Claude заблокировали: как продолжить работу в Claude Code | [tools/claude-zablokirovali.md](tools/claude-zablokirovali.md) |
+| Аналог OpenRouter из России: перенос проекта за 5 минут | [tools/analog-openrouter.md](tools/analog-openrouter.md) |
+| Ошибки API 401, 403, 404, 429, 5xx | [tools/oshibki-api.md](tools/oshibki-api.md) |
+
 ## Код
 
 | Язык | Пример |
@@ -39,8 +47,8 @@
 | 401 | ключ неверный, истёк, отключён или исчерпан бюджет ключа | проверьте ключ в консоли |
 | 403 | недостаточно средств или ключу запрещена эта модель | пополните баланс / проверьте белый список моделей ключа |
 | 404 | неверный адрес | OpenAI-протокол — с `/v1`, Anthropic — без `/v1` |
+| 404 `model_not_found` | опечатка в названии модели | скопируйте название со страницы цен |
 | 429 | слишком много запросов | повторите позже |
-| 503 `model_not_found` | опечатка в названии модели | скопируйте название со страницы цен |
 
 Подробнее: [docs.ruapi.ai](https://docs.ruapi.ai).
 
@@ -48,7 +56,7 @@
 
 - Не публикуйте свой ключ в коде и скриншотах. Используйте переменные окружения.
 - Цены и список моделей меняются — актуальные данные только на [ruapi.ai/pricing](https://ruapi.ai/pricing).
-- Репозиторий ведёт автор Telegram-канала [«Нейросети без границ»](https://t.me/neuroseti_bez_granic), который сотрудничает с RuAPI. Официальная документация — [docs.ruapi.ai](https://docs.ruapi.ai).
+- Репозиторий ведёт команда RuAPI; новости и разборы — в Telegram-канале [«Нейросети без границ»](https://t.me/neuroseti_bez_granic). Официальная документация — [docs.ruapi.ai](https://docs.ruapi.ai).
 
 ---
 
@@ -61,6 +69,6 @@ Configuration examples for connecting AI tools and SDKs to [RuAPI](https://ruapi
 - Auth: `Authorization: Bearer sk-...`
 - Model names must exactly match the [pricing page](https://ruapi.ai/pricing).
 
-See the `tools/` and `code/` folders. Maintained by the author of the Telegram channel «Нейросети без границ», who cooperates with RuAPI. Official docs: [docs.ruapi.ai](https://docs.ruapi.ai).
+See the `tools/` and `code/` folders. Maintained by the RuAPI team (Telegram channel «Нейросети без границ»). Official docs: [docs.ruapi.ai](https://docs.ruapi.ai).
 
 License: MIT
